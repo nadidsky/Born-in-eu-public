@@ -16,6 +16,9 @@ Installed apps also check this repository for app and brand data updates by them
 `feed/` holds the current brand data: `manifest.json`, its signature `manifest.json.sig`, and the `brands-*.dat` file it
 names. The app accepts the data only when the signature checks out.
 
+The brand data is licensed under **CC BY-NC-SA 4.0** (credit Born in EU, non-commercial, share alike); see
+[DATA-LICENSE.md](DATA-LICENSE.md) for details and the third-party parts.
+
 ## Signature
 
 Every release is signed with the same key. SHA-256 of the signing certificate:
