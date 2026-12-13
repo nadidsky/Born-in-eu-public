@@ -1,3 +1,5 @@
+> **Moved:** new releases are published at https://github.com/wombatsoft81/Born-in-EU. Installed apps move there by themselves with their next update; this repository gets one last release and then stops.
+
 # Born in EU
 
 An Android app that tells you where a brand really comes from and suggests European alternatives. This repository
